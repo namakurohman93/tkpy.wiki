@@ -5,7 +5,7 @@ tkpy is an utilities for your need to make some automatic function for your Trav
 tkpy provide several object from Travian Kingdom such as Village object, Map object, and Farmlist object so you didn't need to make a complicated request to Travian Kingdom API just for requesting data.
 
 Table of contents
-* tkpy.villages
+* [tkpy.villages](https://github.com/didadadida93/tkpy/wiki/tkpy.villages)
     * tkpy.villages.Villages
     * tkpy.villages.Village
 * tkpy.map
