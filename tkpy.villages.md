@@ -31,7 +31,7 @@ villages['...']
 ---
 # Village
 ###### _class_ tkpy.villages.Village(_client, data_)  
-Represent of Village object. This is the place where village data stored.  
+Represent of Village object. This class is where village data stored.  
 > **Note**:  
 > Instantiate `Village` object is not recommended,  
 > you should create `Village` object through `Villages.pull` method.  
