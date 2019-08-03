@@ -6,8 +6,8 @@ tkpy provide several object from Travian Kingdom such as Village object, Map obj
 
 Table of contents
 * [tkpy.villages](https://github.com/didadadida93/tkpy/wiki/tkpy.villages)
-    * tkpy.villages.Villages
-    * tkpy.villages.Village
+    * [tkpy.villages.Villages](https://github.com/didadadida93/tkpy/wiki/tkpy.villages#villages)
+    * [tkpy.villages.Village](https://github.com/didadadida93/tkpy/wiki/tkpy.villages#village)
 * tkpy.map
     * tkpy.map.Map
     * tkpy.map.Cell
