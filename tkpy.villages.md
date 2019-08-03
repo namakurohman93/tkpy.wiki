@@ -1,5 +1,5 @@
 # Villages  
-###### _class_ tkpy.villages.Villages(client)  
+###### _class_ tkpy.villages.Villages(_client_)  
 A dict like object for storing `Village` object.  
 **Parameters** :
 - **client** - `Gameworld` object that used for request data.
@@ -15,11 +15,11 @@ Find capital village.
 **Properties** :  
 - `Villages.`**raw**  
 A generator function that yield village raw data from TK.  
-**return**: `dict`  
+**yield**: `dict`  
 
 - `Villages.`**dorps**  
 A generator function that yield `Village` object.  
-**return**: `Village` object
+**yield**: `Village` object
 
 Usage:
 ```python
@@ -30,7 +30,7 @@ villages['...']
 ```
 ---
 # Village
-###### _class_ tkpy.villages.Village(client, data)  
+###### _class_ tkpy.villages.Village(_client, data_)  
 Represent of Village object. This is the place where village data stored.  
 > **Note**:  
 > Instantiate `Village` object is not recommended,  
