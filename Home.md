@@ -1,6 +1,5 @@
 # Welcome to the tkpy wiki!
 
-`tkpy` is an utilities for make some automatic function to your Travian: Kingdom account.  
 `tkpy` provide several object from Travian: Kingdom such as `Village`, `Map`, `Notepads`, and `Farmlist` so you don't need to make a complicated request to Travian: Kingdom API.
 
 ## Table of contents
