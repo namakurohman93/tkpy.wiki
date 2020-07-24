@@ -8,40 +8,40 @@ Is an object for storing `Cell` object.
 - `Map.`**pull**()  
 Pulling map data from Travian: Kingdom.
 
-- `Map.`**pull_region_id**(_region_id=[]_)
+- `Map.`**pull_region_id**(_region_id=[]_)  
 Pulling map data from Travian: Kingdom with spesific `region id`.  
 **Parameters** :
     - **region_id** - `list` (optional) list of region id that want too be requested.
 
-- `Map.`**gen_tiles**()
+- `Map.`**gen_tiles**()  
 _Generator method_ that _yield_ `Cell` object.  
 **yield** : - `Cell` object.
 
-- `Map.`**gen_villages**()
+- `Map.`**gen_villages**()  
 _Generator method_ that _yield_ `Cell` object and have `village` data on it.  
 **yield** : - `Cell` object.
 
-- `Map.`**gen_grey_villages**()
+- `Map.`**gen_grey_villages**()  
 _Generator method_ that _yield_ `Cell` object and have `village` data on it but already inactive.  
 **yield** : - `Cell` object.
 
-- `Map.`**gen_abandoned_valley**()
+- `Map.`**gen_abandoned_valley**()  
 _Generator method_ that _yield_ `Cell` object that have `resType` data on it.
 **yield** : - `Cell` object.
 
-- `Map.`**gen_oases**()
+- `Map.`**gen_oases**()  
 _Generator method_ that _yield_ `Cell` object that have `oasis` data on it.
 **yield** : - `Cell` object.
 
-- `Map.`**gen_wilderness**()
+- `Map.`**gen_wilderness**()  
 _Generator method_ that _yield_ `Cell` object that didnt' have any data.
 **yield** : - `Cell` object.
 
-- `Map.`**gen_players**()
+- `Map.`**gen_players**()  
 _Generator method_ that _yield_ `Player` object.
 **yield** : - `Player` object.
 
-- `Map.`**gen_kingdoms**()
+- `Map.`**gen_kingdoms**()  
 _Generator method_ that _yield_ `Kingdom` object.
 **yield** : - `Kingdom` object.
 
@@ -76,7 +76,7 @@ Get `Kingdom` object based on their name or id.
     - **default** - `dict` (optional) when `Kingdom` object not found, will return this value. _(default={})_  
 **return**: `Kingdom` object
 
-- `Map.`**slice**(_center, radius_)
+- `Map.`**slice**(_center, radius_)  
 For slicing map based on area of your interest.  
 **Parameters** :
     - **center** - `tuple` `x` `y` coordiate of center of sliced map
