@@ -28,7 +28,7 @@ Represent of Village object. This class is where village data stored.
 - `Village.`**pull**()  
 Pulling village data.
 
-- `Village.`**send_attack**(_x=None, y=None, units=None, target_id=None check_target=True_)  
+- `Village.`**send_attack**(_x=None, y=None, units=None, target_id=None, check_target=True_)  
 Send request to Travian: Kingdom for attacking another village.  
 **Parameters** :
     - **x** - `int` (optional) value of `x` coordinate.  
