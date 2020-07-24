@@ -4,7 +4,7 @@
 
 ## Table of contents
 * [Villages](https://github.com/didadadida93/tkpy/wiki/Villages)
-* [Village](https://github.com/didadadida93/tkpy/wiki/Village)
+* [Village](https://github.com/didadadida93/tkpy/wiki/Villages#village)
 * [Map](https://github.com/didadadida93/tkpy/wiki/Map)
 * [Farmlist](https://github.com/didadadida93/tkpy/wiki/Farmlist)
 * [Notepad](https://github.com/didadadida93/tkpy/wiki/Notepad)
