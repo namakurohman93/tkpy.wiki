@@ -2,6 +2,7 @@
 ## Building Type
 
 | Official Name | Enums Name |
+| ------------- | ---------- |
 | Woodcutter | WOODCUTTER |
 | Clay Pit | CLAY_PIT |
 | Iron Mine | IRON_MINE |
@@ -48,6 +49,7 @@
 ## Roman Troop
 
 | Official Name | Enums Name |
+| ------------- | ---------- |
 | Legionnaire | LEGIONNAIRE |
 | Praetorian | PRAETORIAN |
 | Imperian | IMPERIAN |
@@ -63,6 +65,7 @@
 ## Teuton Troop
 
 | Official Name | Enums Name |
+| ------------- | ---------- |
 | Clubswinger | CLUBSWINGER |
 | Spearfighter | SPEARFIGHTER |
 | Axefighter | AXEFIGHTER |
@@ -78,6 +81,7 @@
 ## Gaul Troop
 
 | Official Name | Enums Name |
+| ------------- | ---------- |
 | Phalanx | PHALANX |
 | Swordsman | SWORDSMAN |
 | Pathfinder | PATHFINDER |
