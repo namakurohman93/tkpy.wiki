@@ -8,6 +8,7 @@
 * [Map](https://github.com/didadadida93/tkpy/wiki/Map)
 * [Farmlist](https://github.com/didadadida93/tkpy/wiki/Farmlist)
 * [Notepad](https://github.com/didadadida93/tkpy/wiki/Notepad)
+* [Enums](https://github.com/didadadida93/tkpy/wiki/Enums)
 
 ## Disclaimer
 _Please note that this is a research project, i am by no means responsible for any usage of this utilities._  
