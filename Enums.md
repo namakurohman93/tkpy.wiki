@@ -85,7 +85,7 @@
 | Phalanx | PHALANX |
 | Swordsman | SWORDSMAN |
 | Pathfinder | PATHFINDER |
-| Theutates Thunder | THEUTAES_THUNDER |
+| Theutates Thunder | THEUTATES_THUNDER |
 | Druidrider | DRUIDRIDER |
 | Haeduan | HAEDUAN |
 | Trebuchet | TREBUICHET |
