@@ -41,7 +41,7 @@
 | Great Warehouse | GREAT_WAREHOUSE |
 | Great Granary | GREAT_GRANARY |
 | World of Wonder | WORLD_OF_WONDER |
-| Horse Drinking Trough | HOSER_DRINKING_TROUGH |
+| Horse Drinking Trough | HORSE_DRINKING_TROUGH |
 | Water Ditch | WATER_DITCH |
 | Natarian Wall | NATARIAN_WALL |
 | Hidden Treasury | HIDDEN_TREASURY |
