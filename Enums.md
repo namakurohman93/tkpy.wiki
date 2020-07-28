@@ -88,7 +88,7 @@
 | Theutates Thunder | THEUTATES_THUNDER |
 | Druidrider | DRUIDRIDER |
 | Haeduan | HAEDUAN |
-| Trebuchet | TREBUICHET |
+| Trebuchet | TREBUCHET |
 | Chieftain | CHIEFTAIN |
 | Settler | SETTLER | 
 | Hero | HERO |
