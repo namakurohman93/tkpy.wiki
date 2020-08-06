@@ -33,6 +33,10 @@ _Generator method_ that _yield_ `Cell` object that have `resType` data on it.
 _Generator method_ that _yield_ `Cell` object that have `oasis` data on it.
 **yield** : - `Cell` object.
 
+- `Map.`**gen_unoccupied_oases**()  
+_Generator method_ that _yield_ `Cell` object that have `oasis` data on it and it is unoccupied.
+**yield** : - `Cell` object.
+
 - `Map.`**gen_wilderness**()  
 _Generator method_ that _yield_ `Cell` object that didnt' have any data.
 **yield** : - `Cell` object.
