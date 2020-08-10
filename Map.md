@@ -11,22 +11,22 @@ Pulling map data from Travian: Kingdom.
 - `Map.`**pull_region_id**(_region_id=[]_)  
 Pulling map data from Travian: Kingdom with spesific `region id`.  
 **Parameters** :
-    - **region_id** - `list` (optional) list of region id that want too be requested.
+    - **region_id** - `list` (optional) list of region id that want to be requested.
 
 - `Map.`**gen_tiles**()  
 _Generator method_ that _yield_ `Cell` object.  
 **yield** : - `Cell` object.
 
 - `Map.`**gen_villages**()  
-_Generator method_ that _yield_ `Cell` object and have `village` data on it.  
+_Generator method_ that _yield_ `Cell` object that have `village` data on it.  
 **yield** : - `Cell` object.
 
 - `Map.`**gen_grey_villages**()  
-_Generator method_ that _yield_ `Cell` object and have `village` data on it but already inactive.  
+_Generator method_ that _yield_ `Cell` object that have `village` data on it but already inactive.  
 **yield** : - `Cell` object.
 
 - `Map.`**gen_abandoned_valley**()  
-_Generator method_ that _yield_ `Cell` object that have `resType` data on it.  
+_Generator method_ that _yield_ `Cell` object that have `resType` but didn't have `village` data on it.  
 **yield** : - `Cell` object.
 
 - `Map.`**gen_oases**()  
